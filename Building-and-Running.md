@@ -9,6 +9,7 @@ When switching between the dev and release branches or to ensure you have the la
 The build will compress the templates into multiple zip files which are written to the artifacts\build\ProjectTemplates folder. 
 
 These zip archives contain the template content which are included in Visual Studio. 
+
 **Do not extract the contents of these zips manually to your Visual Studio template folders, doing so can later cause issues when upgrading to a later official build of the templates.**
 
 The build also produces samples which are extracted from the generated template content. You can find these generated samples in the artifacts\build\test folder. This generated sample content is also used by the unit tests.
