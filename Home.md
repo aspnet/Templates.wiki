@@ -7,7 +7,7 @@ This project is part of ASP.NET 5. You can find samples, documentation and getti
 
 In order to build the templates which include a generated sample of each template, you run the build.cmd script from the root repo folder:
 
-    `c:\git\Templates [dev]> .\build.cmd`
+    c:\git\Templates [dev]> .\build.cmd
 
 When switching between the dev and release branches or to ensure you have the latest packages, be sure to run 'git clean -xdf' from the root repo folder before building.
 
