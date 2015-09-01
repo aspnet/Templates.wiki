@@ -3,4 +3,5 @@ ASP.NET Templates provide project templates which are used in Visual Studio for 
 
 This project is part of ASP.NET 5. You can find samples, documentation and getting started instructions for ASP.NET 5 at the [Home](https://github.com/aspnet/home) repo.
 
-Building and Running
+[Building and Running](https://github.com/aspnet/Templates/wiki/Building-and-Running)
+[Build Structure]
