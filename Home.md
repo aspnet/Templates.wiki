@@ -5,4 +5,4 @@ This project is part of ASP.NET 5. You can find samples, documentation and getti
 
 Get started [building and running](https://github.com/aspnet/Templates/wiki/Building-and-Running).
 
-Get started [contributing](https://github.com/aspnet/Templates/wiki/Contributing).
+Get started [contributing](https://github.com/aspnet/Templates/wiki/Contributing-to-Templates).
