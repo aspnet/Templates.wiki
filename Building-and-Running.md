@@ -1,10 +1,16 @@
 # How to build
 
-In order to build the templates which include a generated sample of each template, you run the build.cmd script from the root repo folder:
+## Prerequisites
+
+The following are required in order to build the template projects:
+* [Visual Studio 2015](https://www.visualstudio.com/downloads/download-visual-studio-vs)
+* [npm Package Manager](https://www.npmjs.com/package/npm)
+
+To build the templates and a generated sample, run the build.cmd script from the root repo folder:
 
     c:\git\Templates [dev]> .\build.cmd
 
-When switching between the dev and release branches or to ensure you have the latest packages, be sure to run 'git clean -xdf' from the root repo folder before building.
+When switching between the dev and release branches or to ensure you have the latest packages, be sure to run 'git clean -xdf' from the root folder before building.
 
 The build will compress the templates into multiple zip files which are written to the artifacts\build\ProjectTemplates folder. 
 
