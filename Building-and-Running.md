@@ -41,7 +41,7 @@ should result in a package restore being performed then output similar to:
 
 First you need to set Visual Studio to restore from either the dev or release feeds, as appropriate:
 
-For dev branch use: https://www.myget.org/F/aspnetvnext/
+For dev branch use: https://www.myget.org/F/aspnetlitedev/
 
 For release branch use: https://www.myget.org/F/aspnetrelease/
 
