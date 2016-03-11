@@ -25,23 +25,14 @@ The build also produces samples which are extracted from the generated template 
 
 In order to run from the command line, run the following from the template folder you wish to run:
 
-    C:\git\Templates\artifacts\build\Test\StarterWeb [dev]> .\run.cmd web
+    C:\git\Templates\artifacts\build\Test\StarterWeb [dev]> dotnet run
 
-should result in a package restore being performed then output similar to:
-
-> running dnx web --packages "C:\git\Templates\tools\\..\packages"
-
-> info    : [Microsoft.Net.Http.Server.WebListener] Start
-
-> info    : [Microsoft.Net.Http.Server.WebListener] Listening on prefix: http://localhost:5000/
-
-> Application started. Press Ctrl+C to shut down.
 
 ## Visual Studio
 
 First you need to set Visual Studio to restore from either the dev or release feeds, as appropriate:
 
-For dev branch use: https://www.myget.org/F/aspnetlitedev/
+For dev branch use: https://www.myget.org/F/aspnetvnext/
 
 For release branch use: https://www.myget.org/F/aspnetrelease/
 
