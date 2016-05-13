@@ -40,4 +40,4 @@ This can be set via Tools -> NuGet Package Manager -> Package Manager Settings, 
 
 After setting the package sources, you can then select File -> Open -> Project and browse to and open the project.json in the intermediate\test folder.
 
-From here you can build, debug and test the template. Note that in some cases, the released Visual Studio tooling may be lagging behind what the template repository is using. When that is the case, you will only be able to run the templates via dotnet run as described above.
+From here you can build, debug and test the template.** Note that in some cases, the released Visual Studio tooling may be lagging behind what the template repository is using. When that is the case, you will only be able to run the templates via dotnet run as described above.**
