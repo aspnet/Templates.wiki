@@ -18,14 +18,14 @@ These zip archives contain the template content which are included in Visual Stu
 
 **Do not extract the contents of these zips manually to your Visual Studio template folders, doing so can later cause issues when upgrading to a later official build of the templates.**
 
-The build also produces samples which are extracted from the generated template content. You can find these generated samples in the artifacts\build\test folder. This generated sample content is also used by the unit tests.
+The build also produces samples which are extracted from the generated template content. You can find these generated samples in the intermediate\test folder. This generated sample content is also used by the unit tests.
 
 # How to run generated samples
 ## Command Line
 
 In order to run from the command line, run the following from the template folder you wish to run:
 
-    C:\git\Templates\artifacts\build\Test\StarterWeb [dev]> dotnet run
+    C:\git\Templates\intermediate\Test\StarterWeb [dev]> dotnet run
 
 
 ## Visual Studio
@@ -38,6 +38,6 @@ For release branch use: https://www.myget.org/F/aspnetrelease/
 
 This can be set via Tools -> NuGet Package Manager -> Package Manager Settings, Package Sources.
 
-After setting the package sources, you can then select File -> Open -> Project and browse to and open the project.json in the artifacts\build\test folder.
+After setting the package sources, you can then select File -> Open -> Project and browse to and open the project.json in the intermediate\test folder.
 
-From here you can build, debug and test the template.
+From here you can build, debug and test the template. Note that in some cases, the released Visual Studio tooling may be lagging behind what the template repository is using. When that is the case, you will only be able to run the templates via dotnet run as described above.
