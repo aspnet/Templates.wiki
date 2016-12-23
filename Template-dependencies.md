@@ -1,5 +1,4 @@
  - [from bower](https://github.com/aspnet/Templates/blob/dev/src/BaseTemplates/StarterWeb/bower.json)
- - [from gulp](https://github.com/aspnet/Templates/blob/dev/src/BaseTemplates/StarterWeb/gulpfile.js)
 
 | Name  | Version used | Current Stable | Next release |
 | ------------- | -------------: | -------------: | -------------: |
